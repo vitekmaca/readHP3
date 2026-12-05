@@ -464,7 +464,9 @@
     lupin:'__IMG_lupin__',mozkomor:'__IMG_mozkomor__',draco:'__IMG_draco__',crabbegoyle:'__IMG_crabbegoyle__',
     neville:'__IMG_neville__',brumbal:'__IMG_brumbal__',mcgonagallova:'__IMG_mcgonagallova__',hagrid:'__IMG_hagrid__',
     klofan:'__IMG_klofan__',trelawney:'__IMG_trelawney__',snape:'__IMG_snape__',madampomfreyova:'__IMG_madampomfreyova__',
-    pettigrew:'__IMG_pettigrew__',cho:'__IMG_cho__',papusik:'__IMG_papusik__',voldemort:'__IMG_voldemort__'
+    pettigrew:'__IMG_pettigrew__',cho:'__IMG_cho__',papusik:'__IMG_papusik__',
+    petunie:'__IMG_petunie__',dudley:'__IMG_dudley__',buclatadama:'__IMG_buclatadama__',madamhoochova:'__IMG_madamhoochova__',
+    james:'__IMG_james__',lily:'__IMG_lily__',voldemort:'__IMG_voldemort__'
   };
   function hasPortrait(id){var u=PORTRAITS[id];return !!(u&&u.slice(0,5)==='data:');}
   function imgPortrait(id,alt){return hasPortrait(id)?'<img src="'+PORTRAITS[id]+'" alt="'+esc(alt||'')+'" loading="lazy">':null;}
@@ -524,6 +526,12 @@
     {id:'vernon',gi:1,name:'Strýc Vernon Dursley',en:'Vernon Dursley',race:'mudla',rlab:'Mudla',ic:'mudla',
       kid:'Harryho protivný strýc. Harrymu slíbí podepsat povolení do Prasinek, ale jen když bude Harry na tetu Marge celý týden hodný.',
       dad:'Kouzla nesnáší a Harryho se snaží co nejvíc ponížit. Jeho sestra Marge je ještě horší.'},
+    {id:'petunie',gi:2,name:'Teta Petunie',en:'Petunia Dursley',race:'mudla',rlab:'Harryho teta',ic:'mudla',
+      kid:'Harryho hubená teta s dlouhým krkem, která se pořád dívá přes plot k sousedům. Na návštěvu tety Marge se chystá celý dům.',
+      dad:'Sestra Harryho mámy Lily. Kouzla nesnáší a Harrymu o jeho rodičích nikdy nic hezkého neřekne.'},
+    {id:'dudley',gi:2,name:'Dudley Dursley',en:'Dudley Dursley',race:'mudla',rlab:'Harryho bratranec',ic:'mudla',
+      kid:'Harryho rozmazlený bratranec, kterého teta Marge zahrnuje penězi a dárky, zatímco Harry nedostane nic.',
+      dad:'Rozmazlený syn Dursleyových. Při návštěvě tety Marge si užívá, jak je Harry ponižovaný.'},
     {id:'marge',gi:2,name:'Teta Marge',en:'Aunt Marge',race:'mudla',rlab:'Vernonova sestra',ic:'mudla',
       kid:'Strýcova sestra, která chová buldoky a Harryho nemá ráda. Když se ošklivě otře o Harryho rodiče, stane se něco, co nikdo nečekal.',
       dad:'Krutá a hlučná mudla. Její urážky Harryho rodičů vedou k Harryho nechtěnému kouzlu a k útěku od Dursleyových.'},
@@ -587,9 +595,21 @@
     {id:'snape',gi:7,name:'Severus Snape',en:'Severus Snape',race:'kouzelnik',rlab:'Profesor lektvarů',ic:'kouzelnik',say:'snejp',
       kid:'Profesor lektvarů, kterého se Neville bojí nejvíc ze všech. Profesora Lupina očividně nemá rád.',
       dad:'Nenávidí Harryho otce i jeho přátele ze školních let. Ví, že je Lupin vlkodlak, a nevěří, že Black je nevinný.'},
+    {id:'buclatadama',gi:8,name:'Buclatá dáma',en:'The Fat Lady',race:'duch',rlab:'Obraz u nebelvírské věže',ic:'duch',
+      kid:'Obraz tlusté dámy v růžových šatech, který hlídá vchod do nebelvírské věže a pouští dovnitř jen toho, kdo zná heslo.',
+      dad:'Když nepustí Siria Blacka dovnitř, rozsápe jí obraz. Vyděšená se schová a na její místo nastoupí ztřeštěný Sir Cadogan.'},
+    {id:'madamhoochova',gi:9,name:'Madame Hoochová',en:'Madam Hooch',race:'kouzelnik',rlab:'Učitelka létání a rozhodčí',ic:'kouzelnik',
+      kid:'Učitelka létání se žlutýma očima jako jestřáb. Píská famfrpálové zápasy.',
+      dad:'Rozhoduje všechny zápasy včetně surového finále proti Zmijozelu.'},
     {id:'madampomfreyova',gi:9,name:'Madame Pomfreyová',en:'Madam Pomfrey',race:'kouzelnik',rlab:'Školní ošetřovatelka',ic:'kouzelnik',
       kid:'Školní ošetřovatelka, která na všechno doporučuje čokoládu.',
       dad:'Stará se o Harryho po pádu z koštěte i po setkání s mozkomory.'},
+    {id:'james',gi:10,name:'James Potter',en:'James Potter',race:'kouzelnik',rlab:'Harryho táta',ic:'kouzelnik',
+      kid:'Harryho táta. Ve škole to byl skvělý famfrpálový hráč a velký vtipálek s partou nejlepších kamarádů.',
+      dad:'Jeden z Pobertů, přezdívka Dvanácterák, protože se uměl proměnit v jelena. Proto má Harryho Patron podobu jelena.'},
+    {id:'lily',gi:12,name:'Lily Potterová',en:'Lily Potter',race:'kouzelnik',rlab:'Harryho máma',ic:'kouzelnik',
+      kid:'Harryho máma. Když se k Harrymu blíží mozkomoři, slyší Harry její hlas.',
+      dad:'Obětovala se, aby Harryho ochránila před Voldemortem. Mozkomoři v Harrym probouzejí vzpomínku na tu noc.'},
     {id:'pettigrew',gi:10,name:'Petr Pettigrew',en:'Peter Pettigrew',race:'kouzelnik',rlab:'Kamarád Harryho rodičů',ic:'kouzelnik',
       kid:'Malý kluk, který chodil do školy s Harryho tátou. Dospělí o něm mluví jako o hrdinovi, kterého zabil Sirius Black.',
       dad:'Skutečný zrádce. Prozradil Voldemortovi, kde se Potterovi skrývají, a pak Siria obvinil, uřízl si prst a schoval se jako krysa Prašivka.'},
@@ -697,6 +717,17 @@
     ]},
     cho:{ahead:'Jak bys hrál proti někomu, kdo se ti líbí?',beats:[
       [13,'Na zápase Nebelvír proti Havraspáru je chytačkou soupeře a Harryho to dost rozptyluje.']
+    ]},
+    james:{ahead:'Co myslíš, že by Harryho táta řekl na to, jak se Harry letos zachoval?',beats:[
+      [10,'Harry se dozví, že jeho nejlepším přítelem byl Sirius Black.'],
+      [18,'Ukáže se, že byl jedním z Pobertů a uměl se proměnit v jelena.'],
+      [21,'Harry vyčaruje Patrona v podobě jelena, jako by mu táta pomáhal.']
+    ]},
+    lily:{ahead:'Proč myslíš, že Harry slyší mámin hlas zrovna u mozkomorů?',beats:[
+      [12,'Při učení Patrona Harry slyší, jak ho máma brání.']
+    ]},
+    buclatadama:{ahead:'Jak by ses cítil, kdyby tvůj obraz někdo rozřezal?',beats:[
+      [8,'Nepustí Blacka do věže a ten jí rozsápe obraz.']
     ]},
     marge:{ahead:'Co bys dělal, kdyby někdo urážel tvoje rodiče?',beats:[
       [2,'Uráží Harryho rodiče a nafoukne se jako balon.']

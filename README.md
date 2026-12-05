@@ -7,7 +7,7 @@ Web: https://vitekmaca.github.io/readHP3/
 ## Aktuální stav
 
 - **Kapitoly:** 22, každá se shrnutím, „na co se zaměřit“, otázkami, slovíčky, kvízem, metrem strašidelnosti, dětským převyprávěním a „co bylo minule“.
-- **Postavy:** 30. **20 má portrét** převzatý z dílu 2 (Harry, Ron, Hermiona, Hedvika, strýc Vernon, Popletal, Arthur, Molly, Percy, Fred a George, Ginny, Draco, Crabbe a Goyle, Neville, Brumbál, McGonagallová, Hagrid, Snape, Madame Pomfreyová, Voldemort). **10 nových zatím bez portrétu** (ikonka): teta Marge, Sirius Black, Stan Silnička, Prašivka, Křivonožka, profesor Lupin, mozkomoři, Klofan, profesorka Trelawneyová, Petr Pettigrew.
+- **Postavy:** 30. **22 má portrét** — 20 převzatých z dílu 2 (Harry, Ron, Hermiona, Hedvika, strýc Vernon, Popletal, Arthur, Molly, Percy, Fred a George, Ginny, Draco, Crabbe a Goyle, Neville, Brumbál, McGonagallová, Hagrid, Snape, Madame Pomfreyová, Voldemort) a 2 nové (Klofan, profesorka Trelawneyová). **8 zatím bez portrétu** (ikonka): teta Marge, Sirius Black, Stan Silnička, Prašivka, Křivonožka, profesor Lupin, mozkomoři, Petr Pettigrew.
 - **Ilustrace kapitol:** 0 z 22.
 - **Audio:** zatím žádná kapitola.
 
@@ -30,9 +30,9 @@ node build.mjs
 
 ## Co ještě chybí (obrázky)
 
-### 10 portrétů nových postav
+### 8 portrétů nových postav
 
-`assets/portraits/<id>.jpg`, na výšku (3:4): `marge`, `sirius`, `stan`, `prasivka`, `krivonozka`, `lupin`, `mozkomor`, `klofan`, `trelawney`, `pettigrew`.
+`assets/portraits/<id>.jpg`, na výšku (3:4): `marge`, `sirius`, `stan`, `prasivka`, `krivonozka`, `lupin`, `mozkomor`, `pettigrew`.
 
 ### 22 ilustrací kapitol
 

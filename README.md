@@ -7,8 +7,8 @@ Web: https://vitekmaca.github.io/readHP3/
 ## Aktuální stav
 
 - **Kapitoly:** 22, každá se shrnutím, „na co se zaměřit“, otázkami, slovíčky, kvízem, metrem strašidelnosti, dětským převyprávěním a „co bylo minule“.
-- **Postavy:** 31. **29 má portrét** — 20 převzatých z dílu 2 (Harry, Ron, Hermiona, Hedvika, strýc Vernon, Popletal, Arthur, Molly, Percy, Fred a George, Ginny, Draco, Crabbe a Goyle, Neville, Brumbál, McGonagallová, Hagrid, Snape, Madame Pomfreyová, Voldemort) a 9 nových (Klofan, profesorka Trelawneyová, Cho Changová, teta Marge, Sirius Black, profesor Lupin, mozkomoři, Petr Pettigrew, Prašivka). **2 zatím bez portrétu** (ikonka): Stan Silnička, Křivonožka.
-- **Ilustrace kapitol:** 0 z 22.
+- **Postavy:** 31, **všechny mají portrét** ✅ (převzaté z dílu 2 + nové fotky z knihy; Harry, Hermiona a Fred s Georgem mají nový obrázek z třetího dílu).
+- **Ilustrace kapitol:** 2 z 22 (kap. 20 mozkomor u jezera, kap. 21 let na Klofanovi).
 - **Audio:** zatím žádná kapitola.
 
 Appka funguje i bez obrázků a audia — postavy mají místo portrétu ikonku, kapitoly bez nahrávky mají vlastní hlášku a ilustrace prostě chybí.
@@ -30,11 +30,7 @@ node build.mjs
 
 ## Co ještě chybí (obrázky)
 
-### 2 portréty nových postav
-
-`assets/portraits/<id>.jpg`, na výšku (3:4): `stan`, `krivonozka`.
-
-### 22 ilustrací kapitol
+### Ilustrace kapitol (chybí 20)
 
 `assets/scenes/1.jpg` … `22.jpg`, na šířku. Popisky klíčových momentů jsou v šabloně (proměnná `ILLUS`).
 
@@ -42,7 +38,7 @@ node build.mjs
 
 Názvy kapitol a jména drží Medkův překlad podle mé paměti — prosím porovnej s vaším výtiskem, hlavně:
 - názvy kapitol 1, 9 a 22 (**Soví pošta**, **Hrozivá porážka**, **Opět soví pošta**),
-- **Stan Silnička**, **Petr Pettigrew**, **lotroskop**, **Smrtonoš**, **Chroptící chýše**.
+- **Petr Pettigrew**, **lotroskop**, **Smrtonoš**, **Chroptící chýše**.
 
 ## ⚠️ Autorská práva
 

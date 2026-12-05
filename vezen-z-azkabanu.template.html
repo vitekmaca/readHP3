@@ -458,13 +458,13 @@
   // ===== painted portraits (dodáš vlastní ilustrace, viz README) =====
   var PORTRAITS={
     harry:'__IMG_harry__',ron:'__IMG_ron__',hermiona:'__IMG_hermiona__',hedvika:'__IMG_hedvika__',
-    vernon:'__IMG_vernon__',marge:'__IMG_marge__',sirius:'__IMG_sirius__',stan:'__IMG_stan__',
+    vernon:'__IMG_vernon__',marge:'__IMG_marge__',sirius:'__IMG_sirius__',
     popletal:'__IMG_popletal__',artur:'__IMG_artur__',molly:'__IMG_molly__',percy:'__IMG_percy__',
     fredgeorge:'__IMG_fredgeorge__',ginny:'__IMG_ginny__',prasivka:'__IMG_prasivka__',krivonozka:'__IMG_krivonozka__',
     lupin:'__IMG_lupin__',mozkomor:'__IMG_mozkomor__',draco:'__IMG_draco__',crabbegoyle:'__IMG_crabbegoyle__',
     neville:'__IMG_neville__',brumbal:'__IMG_brumbal__',mcgonagallova:'__IMG_mcgonagallova__',hagrid:'__IMG_hagrid__',
     klofan:'__IMG_klofan__',trelawney:'__IMG_trelawney__',snape:'__IMG_snape__',madampomfreyova:'__IMG_madampomfreyova__',
-    pettigrew:'__IMG_pettigrew__',cho:'__IMG_cho__',voldemort:'__IMG_voldemort__'
+    pettigrew:'__IMG_pettigrew__',cho:'__IMG_cho__',papusik:'__IMG_papusik__',voldemort:'__IMG_voldemort__'
   };
   function hasPortrait(id){var u=PORTRAITS[id];return !!(u&&u.slice(0,5)==='data:');}
   function imgPortrait(id,alt){return hasPortrait(id)?'<img src="'+PORTRAITS[id]+'" alt="'+esc(alt||'')+'" loading="lazy">':null;}
@@ -489,8 +489,8 @@
     17:{cap:'Obrovský černý pes táhne Rona za nohu do škvíry u kořenů Vrby mlátičky, Křivonožka tlačí tlapkou na suk.'},
     18:{cap:'V zaprášené Chroptící chýši stojí proti sobě Lupin a Sirius Black s hůlkami, Harry, Ron a Hermiona přitisknutí ke zdi.'},
     19:{cap:'Zelenomodré světlo a z krysy Prašivky vyrůstá malý shrbený muž s vodnatýma očima, Petr Pettigrew.'},
-    20:{cap:'U temného jezera obklopují stovky mozkomorů Harryho a Siria, z druhého břehu se k nim řítí zářivé stříbrné zvíře.'},
-    21:{cap:'Harry a Hermiona letí na Klofanovi k nejvyšší věži, odkud za oknem čeká zavřený Sirius Black.'},
+    20:{cap:'U jezera se nad Harrym sklání mozkomor a z Harryho hůlky vychází jen slabý stříbrný obláček Patrona.'},
+    21:{cap:'Harry a Hermiona letí na Klofanovi nočním nebem kolem bradavického hradu na pomoc Siriovi.'},
     22:{cap:'Ve vlaku domů ťuká na okno maličká sovička s dopisem, Ron ji chytá do dlaní a Harry čte vzkaz od svého kmotra.'}
   };
   // ===== painted chapter scenes (dodáš vlastní ilustrace, viz README) =====
@@ -530,9 +530,6 @@
     {id:'sirius',gi:2,name:'Sirius Black',en:'Sirius Black',race:'kouzelnik',rlab:'Uprchlík z Azkabanu',ic:'eye',say:'sirius blek',
       kid:'Nebezpečný vězeň, kterému se jako prvnímu v historii podařilo utéct z kouzelnického vězení Azkabanu. Mluví o něm i mudlovské zprávy.',
       dad:'Harryho kmotr a nejlepší přítel jeho otce. Dvanáct let seděl v Azkabanu nevinně, za zradu, kterou spáchal někdo jiný. Je zvěromág a umí se proměnit ve velkého černého psa.'},
-    {id:'stan',gi:3,name:'Stan Silnička',en:'Stan Shunpike',race:'kouzelnik',rlab:'Průvodčí Záchranného autobusu',ic:'kouzelnik',
-      kid:'Upovídaný mladý průvodčí z fialového Záchranného autobusu, který vozí kouzelníky v nouzi.',
-      dad:'Od Stana se Harry poprvé dozví, za co sedí Sirius Black v Azkabanu.'},
     {id:'popletal',gi:3,name:'Kornelius Popletal',en:'Cornelius Fudge',race:'kouzelnik',rlab:'Ministr kouzel',ic:'kouzelnik',
       kid:'Ministr kouzel v buřince. Harryho za nafouknutou tetu nepotrestá a místo toho mu dá pokoj v Děravém kotli.',
       dad:'Chce mít Harryho v bezpečí kvůli Blackovi. V závěru věří spíš Snapeovi než dětem.'},
@@ -599,6 +596,9 @@
     {id:'cho',gi:13,name:'Cho Changová',en:'Cho Chang',race:'kouzelnik',rlab:'Chytačka Havraspáru',ic:'kouzelnik',say:'čou čeng',
       kid:'Hezká a milá chytačka havraspárského famfrpálového týmu, o rok starší než Harry. Harry se při zápase přistihne, že se na ni dívá víc než na zlatonku.',
       dad:'Harryho první zamilovanost. Letos se jen mihne na hřišti a v Prasinkách, v dalších dílech bude mít větší roli.'},
+    {id:'papusik',gi:22,name:'Papušík',en:'Pigwidgeon',race:'zvire',rlab:'Ronova sovička',ic:'zvire',
+      kid:'Maličká, strašně ukecaná a nadšená sovička, kterou Sirius pošle s dopisem do vlaku a daruje ji Ronovi místo Prašivky.',
+      dad:'Dárek od Siria pro Rona jako náhrada za krysu. Jméno Papušík jí dá až Ginny v dalším díle.'},
     {id:'voldemort',gi:16,name:'Voldemort',en:'Lord Voldemort',race:'zlo',rlab:'Temný čaroděj',ic:'eye',
       kid:'Temný čaroděj, který zabil Harryho rodiče. Letos se v knize sám neobjeví, ale věštba mluví o jeho služebníkovi.',
       dad:'Je slabý a skrývá se. Útěk jeho služebníka na konci knihy předznamenává jeho návrat.'}

@@ -7,7 +7,7 @@ Web: https://vitekmaca.github.io/readHP3/
 ## Aktuální stav
 
 - **Kapitoly:** 22, každá se shrnutím, „na co se zaměřit“, otázkami, slovíčky, kvízem, metrem strašidelnosti, dětským převyprávěním a „co bylo minule“.
-- **Postavy:** 37, **všechny mají portrét** ✅ (převzaté z dílu 2 + nové fotky z knihy; Harry, Hermiona a Fred s Georgem mají nový obrázek z třetího dílu).
+- **Postavy:** 38, **všechny mají portrét** ✅ (převzaté z dílu 2 + nové fotky z knihy; Harry, Hermiona a Fred s Georgem mají nový obrázek z třetího dílu).
 - **Ilustrace kapitol:** 2 z 22 (kap. 20 mozkomor u jezera, kap. 21 let na Klofanovi).
 - **Audio:** zatím žádná kapitola.
 

@@ -466,7 +466,7 @@
     klofan:'__IMG_klofan__',trelawney:'__IMG_trelawney__',snape:'__IMG_snape__',madampomfreyova:'__IMG_madampomfreyova__',
     pettigrew:'__IMG_pettigrew__',cho:'__IMG_cho__',papusik:'__IMG_papusik__',
     petunie:'__IMG_petunie__',dudley:'__IMG_dudley__',buclatadama:'__IMG_buclatadama__',madamhoochova:'__IMG_madamhoochova__',
-    james:'__IMG_james__',lily:'__IMG_lily__',voldemort:'__IMG_voldemort__'
+    james:'__IMG_james__',lily:'__IMG_lily__',cedric:'__IMG_cedric__',voldemort:'__IMG_voldemort__'
   };
   function hasPortrait(id){var u=PORTRAITS[id];return !!(u&&u.slice(0,5)==='data:');}
   function imgPortrait(id,alt){return hasPortrait(id)?'<img src="'+PORTRAITS[id]+'" alt="'+esc(alt||'')+'" loading="lazy">':null;}
@@ -601,6 +601,9 @@
     {id:'madamhoochova',gi:9,name:'Madame Hoochová',en:'Madam Hooch',race:'kouzelnik',rlab:'Učitelka létání a rozhodčí',ic:'kouzelnik',
       kid:'Učitelka létání se žlutýma očima jako jestřáb. Píská famfrpálové zápasy.',
       dad:'Rozhoduje všechny zápasy včetně surového finále proti Zmijozelu.'},
+    {id:'cedric',gi:9,name:'Cedric Diggory',en:'Cedric Diggory',race:'kouzelnik',rlab:'Kapitán a chytač Mrzimoru',ic:'kouzelnik',say:'sedrik digory',
+      kid:'Vysoký, hezký a férový kapitán mrzimorského týmu. V bouři chytí zlatonku, zatímco Harry padá z koštěte.',
+      dad:'Když zjistí, že Harry spadl, chce zápas nechat opakovat, protože vyhrát takhle mu nepřijde fér. V dalším díle bude mít velkou roli.'},
     {id:'madampomfreyova',gi:9,name:'Madame Pomfreyová',en:'Madam Pomfrey',race:'kouzelnik',rlab:'Školní ošetřovatelka',ic:'kouzelnik',
       kid:'Školní ošetřovatelka, která na všechno doporučuje čokoládu.',
       dad:'Stará se o Harryho po pádu z koštěte i po setkání s mozkomory.'},

@@ -9,7 +9,7 @@ Web: https://vitekmaca.github.io/readHP3/
 - **Kapitoly:** 22, každá se shrnutím, „na co se zaměřit“, otázkami, slovíčky, kvízem, metrem strašidelnosti, dětským převyprávěním a „co bylo minule“.
 - **Postavy:** 40, **všechny mají portrét** ✅ (převzaté z dílu 2 + nové fotky z knihy; Harry, Hermiona a Fred s Georgem mají nový obrázek z třetího dílu).
 - **Ilustrace kapitol:** 2 z 22 (kap. 20 mozkomor u jezera, kap. 21 let na Klofanovi).
-- **Audio:** kapitoly 1–2 (`assets/audio/1.m4a`–`2.m4a`) mají nahrávku.
+- **Audio:** kapitoly 1–3 (`assets/audio/1.m4a`–`3.m4a`) mají nahrávku.
 
 Appka funguje i bez obrázků a audia — postavy mají místo portrétu ikonku, kapitoly bez nahrávky mají vlastní hlášku a ilustrace prostě chybí.
 
